@@ -1,5 +1,7 @@
+
+
 |Field			|Size			|Description  |
-|——————————————————————-|——————————————————————-|————————————-|
+|-----------------------|-----------------------|-------------|
 |Header			|8 Bytes		|"PrintIM\x00"|
 |Version		|Variable		|Null Terminated ASCII String|
 |Extra Null		|0 or 1 byes		|Panasonic cameras seem to put an extra null here, other cameras do not|
